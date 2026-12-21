@@ -12,7 +12,12 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <ClerkProvider>
+    <ClerkProvider
+      publishableKey={
+        process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ||
+        'pk_test_c2luZ3VsYXIta2lkLTE4LmNsZXJrLmFjY291bnRzLmRldiQ'
+      }
+    >
       <html lang="en">
         <body>
           <SignedOut>

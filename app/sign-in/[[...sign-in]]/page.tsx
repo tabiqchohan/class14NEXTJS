@@ -1,9 +1,11 @@
+import { SignIn } from '@clerk/nextjs';
 
-import { SignIn } from '@clerk/nextjs'
-const SignInpage=()=> {
-  return 
-  <>
-  <SignIn />
-  </>
-}
+const SignInpage = () => {
+  return (
+    <>
+      <SignIn />
+    </>
+  );
+};
+
 export default SignInpage;
