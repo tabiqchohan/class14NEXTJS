@@ -1,6 +1,10 @@
 import { clerkMiddleware } from "@clerk/nextjs/server";
 
-export default clerkMiddleware();
+export default clerkMiddleware({
+  publishableKey:
+    process.env.NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY ||
+    'pk_test_c2luZ3VsYXIta2lkLTE4LmNsZXJrLmFjY291bnRzLmRldiQ',
+});
 
 export const config = {
   matcher: [
